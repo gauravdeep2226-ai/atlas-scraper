@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "permitnumber": "TEST-ISSUED-001",
+      "address": "1 ISSUED ST",
+      "typeofwork": "New Building",
+      "permitnumbercreateddate": "2020-01-01",
+      "issuedate": "2020-06-01"
+    },
+    {
+      "permitnumber": "TEST-PENDING-002",
+      "address": "2 PENDING AVE",
+      "typeofwork": "New Building",
+      "permitnumbercreateddate": "2020-01-01"
+    }
+  ]
+}
